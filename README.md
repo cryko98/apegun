@@ -19,9 +19,9 @@ Everything editable lives in the `CONFIG` object at the top of **`script.js`**:
 
 ```js
 const CONFIG = {
-  contract: 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', // real mint address
-  telegram: '',                                  // e.g. 'https://t.me/apegun'
-  pumpfun:  ''                                   // e.g. 'https://pump.fun/coin/<mint>'
+  contract: 'FW9p66Bsgdp5fNYdfEuseNBin8Zw3Ziqm5R1jHmXpump',
+  telegram: '', // still empty — e.g. 'https://t.me/apegun'
+  pumpfun:  'https://pump.fun/coin/FW9p66Bsgdp5fNYdfEuseNBin8Zw3Ziqm5R1jHmXpump'
 };
 ```
 

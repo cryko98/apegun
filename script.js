@@ -4,12 +4,12 @@
    =========================================================== */
 
 const CONFIG = {
-  // Paste the real mint address here when the token is live.
-  contract: 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+  // Official $APEGUN mint address.
+  contract: 'FW9p66Bsgdp5fNYdfEuseNBin8Zw3Ziqm5R1jHmXpump',
   // Paste the Telegram invite link here (e.g. 'https://t.me/apegun').
   telegram: '',
-  // Paste the pump.fun coin page here (e.g. 'https://pump.fun/coin/<mint>').
-  pumpfun: ''
+  // pump.fun coin page.
+  pumpfun: 'https://pump.fun/coin/FW9p66Bsgdp5fNYdfEuseNBin8Zw3Ziqm5R1jHmXpump'
 };
 
 /* ---------- apply config to the page ---------- */
